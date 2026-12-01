@@ -1,0 +1,1 @@
+Salve aqui os prints dos testes (teste1.png ... teste6.png), conforme docs/DOCUMENTACAO.md.
