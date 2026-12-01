@@ -7,7 +7,7 @@ Projeto Final da disciplina de PHP e MySQL: um site completo para uma universida
 ## Integrante
 
 | João Bonfin 
-|------|----------------|
+
 ## Tema
 
 **Universidade dos Gatos Ninjas.** Os gatos se matriculam em cursos como Furtividade Felina, Escalada de Cortinas e Defesa Contra Aspiradores, sobem de faixa (branca até preta) e têm no máximo nove vidas.
